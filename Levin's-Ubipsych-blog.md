@@ -1,4 +1,7 @@
-#Woensdag 10 februari ONTWERPEN
+#Week 1
+##Dinsdag 09 februari TESTEN
+##Dinsdag 09 februari ANALYSEREN
+##Woensdag 10 februari ONTWERPEN
 
 **ontwerpuitdagingen, vragen, testontwerp**
 1. plan deze ontwerpfase (één of twee keer 90 minuten); timebox de taken. Zijn er nog meer taken?
