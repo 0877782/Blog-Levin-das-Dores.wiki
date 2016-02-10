@@ -1,4 +1,6 @@
-#ontwerpuitdagingen, vragen, testontwerp
+#Woensdag 10 februari ONTWERPEN
+
+**ontwerpuitdagingen, vragen, testontwerp**
 1. plan deze ontwerpfase (één of twee keer 90 minuten); timebox de taken. Zijn er nog meer taken?
 2. divergeer op ontwerpuitdagingen. Elk teamlid stelt ten minste 20 mogelijke en onmogelijke problematische overgangen in het leven van een student voor. Je hebt hier veel vrijheid in; het mag voor een student van 1800 zijn, of een van 2050. Liefst wel een mens.
 3. convergeer. Kies uit alle ingebrachte ontwerpuitdagingen één uitdaging om aan te pakken.
