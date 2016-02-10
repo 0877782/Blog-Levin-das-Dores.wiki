@@ -6,7 +6,7 @@
 5. registreer. Stel een lijst op van de vragen, geprioriteerd en gesoorteerd op MoSCoW. Voeg mogelijke, verwachte, ongewenste (meer?) antwoorden toe per rij.
 
 ## Definition of Done
-**per teamlid**
+**per teamlid**<br>
 _**20 problematische overgangen**_
 * van bierbuik naar six-pack
 * van bob naar huis
