@@ -7,7 +7,7 @@
 
 ## Definition of Done
 **per teamlid**
-1. 20 problematische overgangen
+_**20 problematische overgangen**_
 * van bierbuik naar six-pack
 * van bob naar huis
 * van leeg a4tje naar eerste zin
@@ -29,7 +29,7 @@
 * van tof werk naar portfolio
 * van streep naar schets
 
-2. 20 vragen aan de doelgroep
+_**20 vragen aan de doelgroep**_
 
 * hoe wordt je wakker?
 * hoe laat ga je slapen?
