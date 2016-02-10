@@ -3,14 +3,14 @@
 ##Dinsdag 09 februari ANALYSEREN
 ##Woensdag 10 februari ONTWERPEN
 
-**ontwerpuitdagingen, vragen, testontwerp**
+###ontwerpuitdagingen, vragen, testontwerp
 1. plan deze ontwerpfase (één of twee keer 90 minuten); timebox de taken. Zijn er nog meer taken?
 2. divergeer op ontwerpuitdagingen. Elk teamlid stelt ten minste 20 mogelijke en onmogelijke problematische overgangen in het leven van een student voor. Je hebt hier veel vrijheid in; het mag voor een student van 1800 zijn, of een van 2050. Liefst wel een mens.
 3. convergeer. Kies uit alle ingebrachte ontwerpuitdagingen één uitdaging om aan te pakken.
 4. vraag. bedenk vragen om aan je doelgroep te stellen. Divergeer en convergeer hierin. Elke teamlid brengt er ten minste 20 in.
 5. registreer. Stel een lijst op van de vragen, geprioriteerd en gesoorteerd op MoSCoW. Voeg mogelijke, verwachte, ongewenste (meer?) antwoorden toe per rij.
 
-## Definition of Done
+Definition of Done<br>
 **per teamlid**<br>
 _**20 problematische overgangen**_
 * van bierbuik naar six-pack
@@ -59,7 +59,10 @@ _**20 vragen aan de doelgroep**_
 * hoe lang slaap je gemiddeld?
 
 
-**per team**
-* planning voor dit ontwerp blok
-* ontwerpuitdaging, met beschrijving van doelgroep en huidige en gewenste situatie.
-* geprioriteerde lijst van vragen aan de doelgroep, met antwoordsoorten per vraag.
+###algorithme voor testcase
+_Ontwerp flows voor je testcase; een stappenplan met beslissingsmomenten waardoor je waarnemingen kunt doen, waarmee je je concept kunt verfijnen._<br><br>
+
+**Definition of Done**<br>
+
+elke student: ten minste vijf flows
+team: één flow om te testen, met aan de mogelijke uitkomsten een conclusie om mee te nemen naar de volgende cyclus.
