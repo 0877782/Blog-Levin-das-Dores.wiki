@@ -1,7 +1,8 @@
-# Week 1
-## Dinsdag 09 februari TESTEN
-## Dinsdag 09 februari ANALYSEREN
-## Woensdag 10 februari ONTWERPEN
+# Week 1:
+**9 & 10 februari** 
+## Testen
+## Analyseren
+## Ontwerpen
 ### Divergeer. 20 mogelijke en onmogelijke problematische overgangen in het leven van een student voor.
 * van bierbuik naar six-pack
 * van bob naar huis
@@ -56,4 +57,7 @@
 * Hoeveel sport je?
 * hoe lang slaap je gemiddeld?
 
+### Prototypen
+
 #Week 2
+**16 & 17 februari**
