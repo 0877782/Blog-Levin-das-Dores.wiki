@@ -61,3 +61,7 @@
 
 #Week 2
 **16 & 17 februari**
+## Testen
+## Analyseren
+## Ontwerpen
+## Prototype
